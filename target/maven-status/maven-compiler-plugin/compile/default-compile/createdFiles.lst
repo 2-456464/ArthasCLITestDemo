@@ -1,0 +1,6 @@
+com\arthas\demo\performance\SlowQueryTask.class
+com\arthas\demo\performance\MemoryLeakTask.class
+com\arthas\demo\performance\CpuHeavyTask.class
+com\arthas\demo\ArthasDemoApplication.class
+com\arthas\demo\controller\PerformanceController.class
+com\arthas\demo\performance\DeadlockTask.class
